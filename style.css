@@ -1,0 +1,120 @@
+:root{
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --accent: #0b74de;
+  --muted: #6b7280;
+  --danger: #e53935;
+  --radius: 12px;
+  --pad: 16px;
+  --maxw: 980px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:#111}
+.topbar{
+  background:var(--accent);
+  color:#fff;
+  padding:12px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 2px 8px rgba(11,116,222,0.12);
+}
+.topbar h1{font-size:18px;margin:0}
+.topbar .nav-link{color:#fff;text-decoration:none;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,0.08)}
+
+.container{
+  max-width:var(--maxw);
+  margin:28px auto;
+  padding:0 16px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:var(--pad);
+  box-shadow:0 6px 18px rgba(16,24,40,0.04);
+  margin-bottom:18px;
+}
+
+.card.narrow{max-width:480px;margin:auto}
+
+h2{margin:0 0 12px 0;font-size:16px}
+
+.controls{
+  display:flex;
+  gap:8px;
+  margin-bottom:12px;
+  align-items:center;
+}
+
+.input{
+  padding:10px 12px;
+  border:1px solid #e6e9ee;
+  border-radius:8px;
+  min-width:0;
+  flex:1;
+  font-size:14px;
+}
+
+.btn{
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  padding:10px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+  font-size:14px;
+}
+.btn.outline{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid var(--accent);
+}
+
+.small{
+  padding:6px 8px;
+  border-radius:8px;
+  font-size:13px;
+  cursor:pointer;
+  border:1px solid #e6e9ee;
+  background:transparent;
+}
+
+.small.danger{color:var(--danger);border-color:rgba(229,57,53,0.12)}
+
+.table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+  background:transparent;
+}
+.table thead th{
+  text-align:left;
+  padding:10px 8px;
+  color:var(--muted);
+  font-weight:600;
+  font-size:13px;
+}
+.table tbody td{
+  padding:10px 8px;
+  border-top:1px solid #f0f2f5;
+}
+
+.footer{
+  text-align:center;
+  color:var(--muted);
+  padding:18px 0;
+  font-size:13px;
+}
+
+.label{display:block;margin-bottom:8px;font-size:14px}
+.actions{margin-top:12px}
+.muted{color:var(--muted);font-size:13px}
+.row{display:flex;gap:8px;align-items:center}
+@media (max-width:640px){
+  .controls{flex-direction:column;align-items:stretch}
+  .topbar{flex-direction:column;gap:8px;align-items:flex-start}
+}
